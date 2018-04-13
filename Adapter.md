@@ -1,2 +1,0 @@
-ReyclerViewAdapter
-ReyclerViewGroupAdapter
