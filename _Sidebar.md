@@ -6,7 +6,7 @@
   * ReyclerViewAdapter
   * ReyclerViewGroupAdapter
 ### ItemDecoration
-  * [RecyclerViewItemDecoration](RecyclerViewItemDecoration.md)
-  * [RecyclerViewSpaceItemDecoration](RecyclerViewSpaceItemDecoration)
+  * [RecyclerViewItemDecoration](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewItemDecoration)
+  * [RecyclerViewSpaceItemDecoration](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewSpaceItemDecoration)
   * RecyclerViewGroupItemDecoration
 
