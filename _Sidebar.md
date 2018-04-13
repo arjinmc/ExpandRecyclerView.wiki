@@ -1,11 +1,11 @@
-* TypeProcessor
+### TypeProcessor
   * RecyclerViewSingleTypeProcessor
   * RecyclerViewMultipleTypeProcessor
   * RecyclerViewGroupTypeProcessor
-* Adapter
+### Adapter
   * ReyclerViewAdapter
   * ReyclerViewGroupAdapter
-* ItemDecoration
+### ItemDecoration
   * RecyclerViewItemDecoration
   * RecyclerViewSpaceItemDecoration
   * RecyclerViewGroupItemDecoration
