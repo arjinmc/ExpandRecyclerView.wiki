@@ -1,3 +1,0 @@
-* RecyclerViewItemDecoration
-* RecyclerViewSpaceItemDecoration
-* RecyclerViewGroupItemDecoration
