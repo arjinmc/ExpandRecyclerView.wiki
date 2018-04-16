@@ -1,6 +1,9 @@
 A adapter extends RecyclerView.Adapter and has two contructors.viewType>=0.  
 继承RecyclerView.Adapter的adapter，有两个构造方法。viewType>=0.
 
+This adapter has data cache that you need to call "notifyDataChanged(List<E> dataList)“ to udpate the data cache when the data has been changed.Other notifyItemXXXX methods from original RecyclerView.Adapter, in this adapter you should use notifyDataItemXXXX instead.  
+这个adapter是有数据缓存的，如果当数据发生了变化，你需要使用"notifyDataChanged(List<E> dataList)“来更新数据。原RecyclerView.Adapter的其他notifyItemXXXX方法，在此adapter中需要用notifyDataItemXXXX来代替。
+
 ## SingleType(单一类型)
 * RecyclerViewAdapter(Context context, List<E> dataList, @LayoutRes int layoutId, RecyclerViewSingleTypeProcessor singleTypeProcessor) 
 
