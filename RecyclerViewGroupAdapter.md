@@ -1,0 +1,44 @@
+A adapter extends RecyclerView.Adapter and has two contructors. Only support group. Default groupType is 0.viewType>=0.  
+继承RecyclerView.Adapter的adapter，有两个构造方法。只支持分组模式。默认分组类型是0.viewType>=0.
+
+* RecyclerViewGroupAdapter(Context context, List<E> dataList, @LayoutRes int[] typeLayoutIds, RecyclerViewGroupTypeProcessor<E> groupTypeProcessor)
+
+* RecyclerViewGroupAdapter(Context context, List<E> dataList, @LayoutRes int[] typeLayoutIds, Integer groupType, RecyclerViewGroupTypeProcessor<E> groupTypeProcessor)
+
+Here is a sample:  
+这是一个例子：
+
+```code
+mGroupAdapter = new RecyclerViewGroupAdapter<>(this, mDataList
+                , new int[]{R.layout.item_group_type, R.layout.item_list_type1}
+                , new RecyclerViewGroupTypeProcessor<Car>() {
+
+            @Override
+            public void onBindGroupViewHolder(RecyclerViewViewHolder holder, int groupPosition, Car car) {
+                TextView tvGroup = holder.getView(R.id.tv_group);
+                tvGroup.setText(car.getGroup());
+            }
+
+            @Override
+            public void onBindItemViewHolder(RecyclerViewViewHolder holder, final int groupPosition, final int itemPosition, Car car) {
+                TextView tvContent = holder.getView(R.id.tv_content);
+                tvContent.setText("Car brand:" + car.getBrand() + " / type: " + car.getTypeName());
+
+                tvContent.setOnClickListener(new View.OnClickListener() {
+                    @Override
+                    public void onClick(View v) {
+                        Toast.makeText(GroupListActivity.this
+                                , "Group: " + groupPosition + "\titemPosition: " + itemPosition, Toast.LENGTH_SHORT).show();
+                    }
+                });
+            }
+
+            @Override
+            public int getItemViewType(int position) {
+                if (mDataList.get(position).getGroup() != null)
+                    return 0;
+                return 1;
+            }
+        });
+```
+
