@@ -5,8 +5,8 @@
   * [RecyclerViewMultipleTypeProcessor](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewMultipleTypeProcessor)
   * [RecyclerViewGroupTypeProcessor](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewGroupTypeProcessor)
 ### Adapter
-  * [RecyclerViewAdapter](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewAdapter）
-  * [RecyclerViewGroupAdapter](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewGroupAdapter）
+  * [RecyclerViewAdapter](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewAdapter)  
+  * [RecyclerViewGroupAdapter](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewGroupAdapter)
 ### ItemDecoration
   * [RecyclerViewItemDecoration](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewItemDecoration)
   * [RecyclerViewSpaceItemDecoration](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewSpaceItemDecoration)
