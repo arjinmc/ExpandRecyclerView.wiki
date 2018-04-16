@@ -23,10 +23,15 @@ RecyclerViewAdapter adapter = new RecyclerViewAdapter<>(this, Arrays.asList(titl
 mAdapter = new RecyclerViewAdapter<>(this, mDataList
     , new int[]{R.layout.item_list_type0, R.layout.item_list_type1}
     , new RecyclerViewMultipleTypeProcessor<Car>() {
+
         @Override
         public void onBindViewHolder(RecyclerViewViewHolder holder, int position, Car object) {
-            TextView textView = holder.getView(R.id.tv_content);
-            textView.setText(object.getBrand() + "/" + object.getTypeName());
+            if(getItemViewType(position) == 0) {
+                TextView textView = holder.getView(R.id.tv_content);
+                textView.setText(object.getBrand() + "/" + object.getTypeName());
+            }else{
+
+            }
         }
 
         @Override
