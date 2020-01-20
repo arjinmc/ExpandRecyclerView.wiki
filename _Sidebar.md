@@ -1,4 +1,4 @@
-## 3.x
+## Now
 ### ViewHolder
   * [RecyclerViewViewHolder](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewViewHolder)
 ### TypeProcessor
@@ -14,9 +14,10 @@
   * [RecyclerViewGridItemDecoration](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewGridItemDecoration)
   * [RecyclerViewGrideSpaceItemDecoration](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewGridSpaceItemDecoration)
   * [RecyclerViewGroupItemDecoration](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewGroupItemDecoration)
+  * [RecyclerViewStickyHeadItemDecoration](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewStickyHeadItemDecoration)
 ### Style
   * [RecyclerViewStyleHelper](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewStyleHelper)
-## 2.x
+## Deprecated
 ### ViewHolder
   * [RecyclerViewViewHolder](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewViewHolder)
 ### TypeProcessor
