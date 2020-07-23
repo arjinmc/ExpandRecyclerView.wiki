@@ -1,4 +1,4 @@
-A abstract class to define wrapper for item type。  
+An abstract class to define wrapper for item type。  
 一个抽象了来封装不同的item类型
 
 ## getLayout() 

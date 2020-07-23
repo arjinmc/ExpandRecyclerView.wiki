@@ -1,4 +1,4 @@
-A adapter extends RecyclerView.Adapter and has two contructors.viewType>=0. <strong>ViewType of items will be automatic grown to 0~n according to the layout resouce array "int[] typeLayoutIds"</strong>.
+An adapter extends RecyclerView.Adapter and has two contructors.viewType>=0. <strong>ViewType of items will be automatic grown to 0~n according to the layout resouce array "int[] typeLayoutIds"</strong>.
 
 继承RecyclerView.Adapter的adapter，有两个构造方法。viewType>=0.ViewType会根据布局资源数组"int[] typeLayoutIds"自增加从0到n。
 

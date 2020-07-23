@@ -1,4 +1,4 @@
-A abstract class to callback ReyclverViewAdapter.ViewHolder.It's support for group viewType, only for ReyclerViewGroupAdapter.  
+An abstract class to callback ReyclverViewAdapter.ViewHolder.It's support for group viewType, only for ReyclerViewGroupAdapter.  
 一个抽象类来回调ReyclverViewAdapter.ViewHolder。只支持分组类型的viewType,只用于ReyclerViewGroupAdapter。
 
 You can get the ViewHolder,position(item position of the adapter) and the Object which position of the data list from the callback "onBindGroupViewHolder"(for group type) and "onBindItemViewHolder"(for item type).  

@@ -1,4 +1,4 @@
-A adapter extends RecyclerView.Adapter and has two contructors. Only support group. Default groupType is 0.viewType>=0.  
+An adapter extends RecyclerView.Adapter and has two contructors. Only support group. Default groupType is 0.viewType>=0.  
 继承RecyclerView.Adapter的adapter，有两个构造方法。只支持分组模式。默认分组类型是0.viewType>=0.
 
 ### Attention 注意

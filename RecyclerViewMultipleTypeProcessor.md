@@ -1,4 +1,4 @@
-A abstract class to callback ReyclverViewAdapter.ViewHolder.It's support for multiple viewType, fits for ReyclerViewAdapter.  
+An abstract class to callback ReyclverViewAdapter.ViewHolder.It's support for multiple viewType, fits for ReyclerViewAdapter.  
 一个抽象类来回调ReyclverViewAdapter.ViewHolder。只支持多种viewType,可用于ReyclerViewAdapter。
 
 You can get the ViewHolder,position(item position of the adapter) and the Object which position of the data list from the callback "onBindViewHolder".  
