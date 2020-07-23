@@ -8,6 +8,8 @@
 ### Adapter
   * [RecyclerViewAdapter](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewAdapter)  
   * [RecyclerViewGroupAdapter](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewGroupAdapter)
+### Item
+  * [RecyclerViewItemWrapper](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewItemWrapper)
 ### ItemDecoration
   * [RecyclerViewLinearItemDecoration](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewLinearItemDecoration)
   * [RecyclerViewLinearSpaceItemDecoration](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewLinearSpaceItemDecoration)
@@ -17,6 +19,9 @@
   * [RecyclerViewStickyHeadItemDecoration](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewStickyHeadItemDecoration)
 ### Style
   * [RecyclerViewStyleHelper](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewStyleHelper)
+### Listener
+  * [OnRecyclerViewItemClickListener](https://github.com/arjinmc/ExpandRecyclerView/wiki/OnRecyclerViewItemClickListener)
+  * [OnRecyclerViewItemLongClickListener](https://github.com/arjinmc/ExpandRecyclerView/wiki/OnRecyclerViewItemLongClickListener)
 ## Deprecated
 ### ViewHolder
   * [RecyclerViewViewHolder](https://github.com/arjinmc/ExpandRecyclerView/wiki/RecyclerViewViewHolder)
