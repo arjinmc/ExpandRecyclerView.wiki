@@ -1,4 +1,4 @@
-A item click listener for RecyclerView.
+A item click listener for RecyclerView.  
 RecyclerView的item点击监听器。
 
 There is a sample:  

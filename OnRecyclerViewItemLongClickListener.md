@@ -1,4 +1,4 @@
-A item long click listener for RecyclerView.
+A item long click listener for RecyclerView.  
 RecyclerView的一个长按点击器。
 
 There is a sample:  

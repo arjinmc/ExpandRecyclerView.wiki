@@ -1,8 +1,8 @@
-A abstract class to define wrapper for item type。
+A abstract class to define wrapper for item type。  
 一个抽象了来封装不同的item类型
 
 ## getLayout() 
-You can define your item layout resource id like R.layout.xxxxx
+You can define your item layout resource id like R.layout.xxxxx  
 你可以在这定义你的布局文件，用R.layout.xxxxx.
 
 ## onBind() 
@@ -10,7 +10,7 @@ You can get the elements of the layout view more convinient with "holder.getView
 你可以在这绑定你的布局的具体内容，通过"holder.getView(int resId)"绑定相应的控件。
 
 ## getViewType()
-You can define item view type here. Must viewType >= zero.
+You can define item view type here. Must viewType >= zero.  
 你可以在这定义这个item的type类型， 必须viewType大于等于0.
 
 There is a sample:  
